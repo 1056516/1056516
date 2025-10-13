@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm <span style="color:#4A90E2;">Angle</span></h1>
+<h1 align="center">Hey, I'm <span style="color:#4A90E2;">Angel</span></h1>
 
 <p align="center">
   <img 
