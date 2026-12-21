@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://chirp0.com">
-    <img src="./assets/chirp-banner.png" width="100%" alt="Chirp — Aurora banner" />
+    <img src="chirp-banner.png" width="100%" alt="Chirp — Aurora banner" />
   </a>
 
   # Lawtie
